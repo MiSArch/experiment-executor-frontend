@@ -1,11 +1,11 @@
-FROM node:18-alpine AS builder
+FROM node:26-alpine AS builder
 
 WORKDIR /app
 
 COPY package.json package-lock.json ./
 COPY assets ./assets
 
-RUN npm install
+RUN npm ci
 COPY . .
 RUN npm run build
 
