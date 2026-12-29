@@ -3,7 +3,7 @@
 </template>
 
 <script setup lang="ts">
-import * as monaco from 'monaco-editor/esm/vs/editor/editor.api'
+import * as monaco from 'monaco-editor/editor/editor.api'
 import {ref, onBeforeUnmount, watch} from 'vue'
 import {
   showOverlay,

@@ -25,7 +25,7 @@
 </template>
 
 <script setup lang="ts">
-import * as monaco from 'monaco-editor/esm/vs/editor/editor.api'
+import * as monaco from 'monaco-editor/editor/editor.api'
 import {ref, watch, onBeforeUnmount, nextTick} from 'vue'
 import {backendUrl, gatlingConfigs, userStepsResetState, testUuid, testVersion, showOverlay, toggleHelpOverlay} from '../util/global-state-handler.ts'
 import {KotlinScenarioModel} from "../model/gatling-work.ts";
